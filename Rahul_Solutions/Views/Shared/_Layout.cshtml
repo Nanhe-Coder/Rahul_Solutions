@@ -1,0 +1,338 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Rahul_Solutions</title>
+    <script type="importmap"></script>
+    <!-- FAVICON -->
+    <link rel="icon"
+          type="image/x-icon"
+          href="~/logo1.png" />
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/about/company-overview.css" asp-append-version="true"/>
+    <link rel="stylesheet" href="~/css/about/mission-vision.css" asp-append-version="true"/>
+    <link rel="stylesheet" href="~/css/about/why-choose-us.css" asp-append-version="true"/>
+    <link rel="stylesheet"  href="~/css/about/infrastructure.css" asp-append-version="true"/>
+
+    <link rel="stylesheet" href="~/css/about/our-team.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/Rahul_Solutions.styles.css" asp-append-version="true" />
+</head>
+<body>
+    <!-- 🔝 TOP RUNNING HEADER -->
+    <div class="top-header">
+        <div class="marquee-text">
+            📦 Welcome to RANA FACILITY SOLUTIONS |
+            CLEANING 🧹 |
+            PACKAGING 📦 |
+            STATIONARY ✏️ |
+            Call: +91 89493 69905 | Email:ranafacility@gmail.com | Delhi, India |
+            Facebook | Instagram | LinkedIn
+        </div>
+    </div>
+
+    <!-- 🔝 NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container">
+
+            <!-- LOGO -->
+            <a class="navbar-brand d-flex align-items-center" href="#">
+
+                <img src="/Img/logo.png"
+                     alt="RFS Logo"
+                     class="logo-img" />
+
+                <div class="ms-2">
+                    <h5 class="mb-0 company-name">
+                        RANA FACILITY
+                    </h5>
+
+                    <small class="company-subtitle">
+                        Cleaning | Packaging | Stationery
+                    </small>
+                </div>
+
+            </a>
+
+            <!-- TOGGLER -->
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#nav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- MENU -->
+            <div id="nav"
+                 class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item dropdown-custom">
+                        <a class="nav-link">
+                            About
+                        </a>
+                          <ul class="dropdown-menu-custom">
+                            <li><a class="" href="/about/company-overview">Company Overview</a></li>
+                            <li><a class="" href="/about/mission-vision">Mission & Vision</a></li>
+                            <li><a class="" href="/about/why-choose-us">Why Choose Us</a></li>
+                            <li><a class="" href="/about/infrastructure">Infrastructure</a></li>
+                            <li><a class="" href="/about/our-team">Our Team</a></li>
+                        </ul>
+
+                    </li>
+
+                    <li class="nav-item dropdown-custom">
+                        <a class="nav-link">
+                            Products
+                        </a>
+                        <ul class="dropdown-menu-custom">
+                            <li><a class="" href="#">Corrugated Boxes</a></li>
+                            <li><a class="" href="#">Bubble Wrap</a></li>
+                            <li><a class="" href="#">Packaging Tapes</a></li>
+                            <li><a class="" href="#">Bope Tape</a></li>
+                            <li><a class="" href="#">Bubble Roll</a></li>
+                            <li><a class="" href="#">Stretch Film</a></li>
+                            <li><a class="" href="#">Honeycomb Paper Roll</a></li>
+                            <li><a class="" href="#">Corrugated Paper Roll</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item  dropdown-custom">
+                        <a class="nav-link">
+                            Gallery
+                        </a>
+                         <ul class="dropdown-menu-custom">
+                            <li><a class="" href="#">Packaging Gallery</a></li>
+                            <li><a class="" href="#">Cleaning Gallery</a></li>
+                            <li><a class="" href="#">Stationery Gallery</a></li>
+                            <li><a class="" href="#">Warehouse Gallery</a></li>
+                            <li><a class="" href="#">Our Activities</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            Blog
+                        </a>
+                    </li>
+
+                    
+
+                    <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                        <a class="btn btn-success px-4"
+                           href="#" style="color:#F8F9FA;">
+                            Contact
+                        </a>
+                    </li>
+                    <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                        <a class="btn btn-success px-4"
+                           href="#" style="color:#F8F9FA;">
+                            Get Quote
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+    
+        <main role="main" class="main-content">
+            @RenderBody()
+        </main>
+    <!--footer second parts now---------->
+    <footer class="bg-dark text-light pt-5" style="background:linear-gradient(135deg,#0f172a,#1e293b);">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4   footer-company">
+                  <a href="/" class="footer-logo">
+                        <img src="/Img/logo.png"
+                         alt="RFS Logo"
+                         class="footer-logo-img" />
+                  </a>
+                    <p class="footer-description">
+                        Premium packaging materials and customized solutions for businesses across India.
+                    </p>
+                    <div class="footer-social-icons">
+                        <a href="#" class="text-light social-icon"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="text-light social-icon"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-light social-icon"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-light social-icon"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+              
+                <div class="col-md-4 col-lg-2 footer-links">
+                     <h5 class="footer-heading">Quick Links</h5>
+
+                     <ul class="list-unstyled footer-menu">
+                      <li>
+                       <a href="/">
+                             <i class="bi bi-chevron-right"></i> Home
+                           </a>
+                       </li>
+                        <li>
+                            <a href="/">
+                                <i class="bi bi-chevron-right"></i>About
+                            </a>
+                        </li>
+                     <li>
+            <a href="/Products">
+                <i class="bi bi-chevron-right"></i> Products
+            </a>
+        </li>
+       
+                        <li>
+                            <a href="/Services">
+                                <i class="bi bi-chevron-right"></i> Gallery
+                            </a>
+                        </li>
+        <li>
+            <a href="/Contact">
+                <i class="bi bi-chevron-right"></i> Contact
+            </a>
+        </li>
+         <li>
+            <a href="/Blog">
+                <i class="bi bi-chevron-right"></i> Blog
+            </a>
+        </li>
+    </ul>
+</div>
+                <div class="col-md-4 col-lg-2 footer-links">
+                     <h5 class="footer-heading"> Our Services</h5>
+
+                     <ul class="list-unstyled footer-menu">
+                      <li>
+                       <a href="/">
+                             <i class="bi bi-chevron-right"></i> Bulk Supply
+                           </a>
+                       </li>
+                        <li>
+                            <a href="/">
+                                <i class="bi bi-chevron-right"></i>Corporate Supply
+                            </a>
+                        </li>
+                     <li>
+                    <a href="/Products">
+                <i class="bi bi-chevron-right"></i> Customized Solutions
+            </a>
+        </li>
+    </ul>
+</div>
+
+                <div class="col-md-4 col-lg-2 footer-links">
+                <h5 class="footer-heading">Products</h5>
+                <ul class="list-unstyled footer-menu">
+                <li>
+                 <a href="/Products/CorrugatedBoxes">
+                <i class="bi bi-chevron-right"></i> Corrugated Boxes
+                </a>
+               </li>
+               <li>
+               <a href="/Products/BubbleWrap">
+                <i class="bi bi-chevron-right"></i> Bubble Wrap
+               </a>
+              </li>
+             
+            
+               <li><a class="" href="#">
+               <i class="bi bi-chevron-right"></i>
+               Packaging Tapes</a></li>
+                        <li><a class="" href="#">
+                                <i class="bi bi-chevron-right"></i>
+                            Bope Tape</a></li>
+                        <li><a class="" href="#">
+                                <i class="bi bi-chevron-right"></i>
+                            Bubble Roll</a></li>
+                        <li><a class="" href="#">
+                                <i class="bi bi-chevron-right"></i>
+                            Stretch Film</a></li>
+                        <li><a class="" href="#">
+                                <i class="bi bi-chevron-right"></i>
+                            Honeycomb Paper Roll</a></li>
+                        <li><a class="" href="#">
+                                <i class="bi bi-chevron-right"></i>
+                            Corrugated Paper Roll</a></li>
+             </ul>
+</div>
+
+                
+<div class="col-md-4 col-lg-2 footer-links footer-quote">
+    <h5 class="footer-heading">Get a Quote</h5>
+    <p class="footer-quote-description">
+        Looking for quality packaging solutions?
+        Contact us today for customized requirements.
+    </p>
+    <a href="#contact" class="footer-quote-btn">
+        Request a Quote
+        <i class="bi bi-arrow-right"></i>
+    </a>
+</div>
+
+</div>
+
+            <hr class="border-secondary my-4">
+
+            <div class="row text-center g-3">
+                <div class="col-md-4">
+                    <span class="badge bg-light text-dark p-2 rounded-pill">
+                        <i class="bi bi-patch-check-fill text-warning me-1"></i> ISO Certified
+                    </span>
+                </div>
+                <div class="col-md-4">
+                    <span class="badge bg-light text-dark p-2 rounded-pill">
+                        <i class="bi bi-recycle text-success me-1"></i> Eco-Friendly Materials
+                    </span>
+                </div>
+                <div class="col-md-4">
+                    <span class="badge bg-light text-dark p-2 rounded-pill">
+                        <i class="bi bi-headset text-info me-1"></i> 24/7 Support
+                    </span>
+                </div>
+            </div>
+
+            <div class="row mt-4 align-items-center">
+                <div class="col-lg-8">
+                    <h6 class="mb-2">Visit Our Facility</h6>
+                    <iframe class="w-100 rounded-4 border-0"
+                            height="180"
+                            loading="lazy"
+                            src="https://www.google.com/maps?q=New+Delhi,+India&output=embed">
+                    </iframe>
+                </div>
+
+                <div class="col-lg-4 mt-4 mt-lg-0">
+                    <h6>Contact</h6>
+                    <p class="mb-1 text-secondary"><i class="bi bi-geo-alt"></i> New Delhi, India</p>
+                    <p class="mb-1 text-secondary"><i class="bi bi-telephone"></i> +91 98765 43210</p>
+                    <p class="text-secondary"><i class="bi bi-envelope"></i> info@packpro.com</p>
+                </div>
+            </div>
+
+            <hr class="border-secondary my-4">
+
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center pb-3">
+                <small class="text-secondary">© 2026 PackPro Solutions. All rights reserved.</small>
+                <div>
+                    <a href="#" class="text-secondary text-decoration-none me-3">Privacy Policy</a>
+                    <a href="#" class="text-secondary text-decoration-none me-3">Terms</a>
+                    <a href="#" class="text-secondary text-decoration-none">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

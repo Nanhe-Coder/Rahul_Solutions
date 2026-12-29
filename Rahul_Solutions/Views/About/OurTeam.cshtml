@@ -1,0 +1,797 @@
+﻿
+@{
+    ViewData["Title"] = "Our Team";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+
+    var leadershipTeam = new[]
+    {
+        new
+        {
+            Name = "Member Name",
+            Designation = "Managing Director",
+            Image = "managing-director.jpg",
+            Description = "Responsible for strategic direction, business development and organizational growth."
+        },
+        new
+        {
+            Name = "Member Name",
+            Designation = "Director - Operations",
+            Image = "operations-director.jpg",
+            Description = "Responsible for operational planning, service delivery and process improvement."
+        },
+        new
+        {
+            Name = "Member Name",
+            Designation = "Business Head",
+            Image = "business-head.jpg",
+            Description = "Focused on customer relationships, business expansion and service excellence."
+        }
+    };
+
+    var managementTeam = new[]
+    {
+        new
+        {
+            Name = "Member Name",
+            Designation = "Operations Manager",
+            Image = "operations-manager.jpg",
+            Description = "Coordinates daily operations, manpower and service execution."
+        },
+        new
+        {
+            Name = "Member Name",
+            Designation = "HR Manager",
+            Image = "hr-manager.jpg",
+            Description = "Responsible for recruitment, employee development and workforce management."
+        },
+        new
+        {
+            Name = "Member Name",
+            Designation = "Quality Manager",
+            Image = "quality-manager.jpg",
+            Description = "Focuses on quality inspections, safety practices and continuous improvement."
+        }
+    };
+
+    var departments = new[]
+    {
+        new
+        {
+            Title = "Cleaning Team",
+            Icon = "bi-stars",
+            Description = "Dedicated professionals focused on maintaining clean and hygienic workplaces."
+        },
+        new
+        {
+            Title = "Packaging Team",
+            Icon = "bi-box-seam",
+            Description = "Responsible for organized packaging, product protection and efficient handling."
+        },
+        new
+        {
+            Title = "Quality & Safety Team",
+            Icon = "bi-shield-check",
+            Description = "Focused on service quality, workplace safety and operational standards."
+        },
+        new
+        {
+            Title = "Customer Support",
+            Icon = "bi-headset",
+            Description = "Supporting customer communication, service coordination and feedback."
+        }
+    };
+
+    var values = new[]
+    {
+        new
+        {
+            Icon = "bi-mortarboard",
+            Title = "Professional Training",
+            Description = "Continuous learning and skill development."
+        },
+        new
+        {
+            Icon = "bi-people",
+            Title = "Teamwork",
+            Description = "Working together towards shared goals."
+        },
+        new
+        {
+            Icon = "bi-shield-check",
+            Title = "Workplace Safety",
+            Description = "Promoting responsible working practices."
+        },
+        new
+        {
+            Icon = "bi-award",
+            Title = "Service Excellence",
+            Description = "Commitment to quality and improvement."
+        }
+    };
+
+    var gallery = new[]
+    {
+        new
+        {
+            Image = "team-training.jpg",
+            Title = "Employee Training"
+        },
+        new
+        {
+            Image = "team-working.jpg",
+            Title = "Teamwork in Action"
+        },
+        new
+        {
+            Image = "team-celebration.jpg",
+            Title = "Life at Our Company"
+        }
+    };
+}
+
+<link rel="stylesheet"
+      href="~/css/about/our-team.css"
+      asp-append-version="true" />
+
+
+<!-- =========================
+     Hero Section
+========================== -->
+
+<section class="ot-hero">
+
+    <div class="container text-center">
+
+        <nav class="ot-breadcrumb"
+             aria-label="Breadcrumb">
+
+            <a href="/">Home</a>
+
+            <span>/</span>
+
+            <a href="/about/company-overview">
+                About Us
+            </a>
+
+            <span>/</span>
+
+            <span aria-current="page">
+                Our Team
+            </span>
+
+        </nav>
+
+        <h1>Meet Our Team</h1>
+
+        <p>
+            Dedicated People. Exceptional Performance.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     Team Overview
+========================== -->
+
+<section class="ot-overview py-5">
+
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-6 ot-reveal">
+
+                <div class="ot-overview-wrapper">
+
+                    <img src="~/images/team/team-overview.jpg"
+                         class="ot-overview-image"
+                         alt="Our professional workforce"
+                         loading="lazy" />
+
+                    <div class="ot-image-label">
+
+                        <i class="bi bi-people"></i>
+
+                        <div>
+
+                            <h5>Our People, Our Strength</h5>
+
+                            <span>United by a Common Purpose</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-6 ot-reveal">
+
+                <span class="ot-subtitle">
+                    THE PEOPLE BEHIND OUR SUCCESS
+                </span>
+
+                <h2 class="ot-heading">
+
+                    Together, We Deliver Excellence
+
+                </h2>
+
+                <p class="ot-description">
+
+                    Our people are at the heart of our
+                    organization. We believe that dedicated
+                    professionals, effective leadership and
+                    strong teamwork are essential for
+                    delivering dependable services.
+
+                </p>
+
+                <p class="ot-description">
+
+                    From strategic planning to daily
+                    cleaning and packaging operations,
+                    our teams work together with a focus
+                    on quality, safety, efficiency and
+                    customer satisfaction.
+
+                </p>
+
+                <ul class="ot-check-list">
+
+                    <li>
+                        <i class="bi bi-check-circle-fill"></i>
+                        Experienced and responsible leadership
+                    </li>
+
+                    <li>
+                        <i class="bi bi-check-circle-fill"></i>
+                        Dedicated operational professionals
+                    </li>
+
+                    <li>
+                        <i class="bi bi-check-circle-fill"></i>
+                        Continuous employee development
+                    </li>
+
+                    <li>
+                        <i class="bi bi-check-circle-fill"></i>
+                        Customer-focused working culture
+                    </li>
+
+                </ul>
+
+                <a href="#leadership-team"
+                   class="btn ot-primary-btn">
+
+                    Meet Our Leaders
+
+                    <i class="bi bi-arrow-down ms-2"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     Leadership Team
+========================== -->
+
+<section class="ot-leadership py-5"
+         id="leadership-team">
+
+    <div class="container">
+
+        <div class="text-center mb-5 ot-reveal">
+
+            <span class="ot-subtitle">
+                MEET OUR LEADERS
+            </span>
+
+            <h2 class="ot-heading">
+                Our Leadership Team
+            </h2>
+
+            <p class="ot-description mx-auto">
+
+                Guiding our organization with vision,
+                responsibility and a commitment to excellence.
+
+            </p>
+
+        </div>
+
+        <div class="row g-4 justify-content-center">
+
+            @foreach (var member in leadershipTeam)
+            {
+                <div class="col-sm-6 col-lg-4 ot-reveal">
+
+                    <article class="ot-member-card">
+
+                        <div class="ot-member-image">
+
+                            <img src="@Url.Content("~/images/team/" + member.Image)"
+                                 alt="@member.Name - @member.Designation"
+                                 loading="lazy" />
+
+                            <div class="ot-member-overlay">
+
+                                <button type="button"
+                                        class="btn ot-profile-btn"
+                                        data-name="@member.Name"
+                                        data-designation="@member.Designation"
+                                        data-description="@member.Description"
+                                        data-image="@Url.Content("~/images/team/" + member.Image)">
+
+                                    View Profile
+
+                                    <i class="bi bi-arrow-right ms-2"></i>
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                        <div class="ot-member-content">
+
+                            <h3>@member.Name</h3>
+
+                            <span class="ot-designation">
+
+                                @member.Designation
+
+                            </span>
+
+                            <p>@member.Description</p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+            }
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     Management Team
+========================== -->
+
+<section class="ot-management py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5 ot-reveal">
+
+            <span class="ot-subtitle">
+                DRIVING DAILY OPERATIONS
+            </span>
+
+            <h2 class="ot-heading">
+                Our Management Team
+            </h2>
+
+            <p class="ot-description mx-auto">
+
+                Dedicated professionals coordinating
+                people, processes and service delivery.
+
+            </p>
+
+        </div>
+
+        <div class="row g-4 justify-content-center">
+
+            @foreach (var member in managementTeam)
+            {
+                <div class="col-sm-6 col-lg-4 ot-reveal">
+
+                    <article class="ot-member-card">
+
+                        <div class="ot-member-image">
+
+                            <img src="@Url.Content("~/images/team/" + member.Image)"
+                                 alt="@member.Name - @member.Designation"
+                                 loading="lazy" />
+
+                            <div class="ot-member-overlay">
+
+                                <button type="button"
+                                        class="btn ot-profile-btn"
+                                        data-name="@member.Name"
+                                        data-designation="@member.Designation"
+                                        data-description="@member.Description"
+                                        data-image="@Url.Content("~/images/team/" + member.Image)">
+
+                                    View Profile
+
+                                    <i class="bi bi-arrow-right ms-2"></i>
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                        <div class="ot-member-content">
+
+                            <h3>@member.Name</h3>
+
+                            <span class="ot-designation">
+
+                                @member.Designation
+
+                            </span>
+
+                            <p>@member.Description</p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+            }
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     Operational Team
+========================== -->
+
+<section class="ot-departments py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5 ot-reveal">
+
+            <span class="ot-subtitle">
+                OUR OPERATIONAL STRENGTH
+            </span>
+
+            <h2 class="ot-heading">
+                Our Operational Team
+            </h2>
+
+            <p class="ot-description mx-auto">
+
+                Specialized teams working together
+                to deliver reliable service solutions.
+
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            @foreach (var department in departments)
+            {
+                <div class="col-sm-6 col-lg-3 ot-reveal">
+
+                    <article class="ot-department-card">
+
+                        <div class="ot-department-icon">
+
+                            <i class="bi @department.Icon"></i>
+
+                        </div>
+
+                        <h3>@department.Title</h3>
+
+                        <p>@department.Description</p>
+
+                    </article>
+
+                </div>
+            }
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     Employee Development
+========================== -->
+
+<section class="ot-values py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5 ot-reveal">
+
+            <span class="ot-light-subtitle">
+                INVESTING IN OUR PEOPLE
+            </span>
+
+            <h2>
+                Our People. Our Strength.
+            </h2>
+
+            <p class="ot-light-description">
+
+                Building a culture of learning,
+                responsibility and professional growth.
+
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            @foreach (var value in values)
+            {
+                <div class="col-sm-6 col-lg-3 ot-reveal">
+
+                    <div class="ot-value-card">
+
+                        <div class="ot-value-icon">
+
+                            <i class="bi @value.Icon"></i>
+
+                        </div>
+
+                        <h3>@value.Title</h3>
+
+                        <p>@value.Description</p>
+
+                    </div>
+
+                </div>
+            }
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     Team Gallery
+========================== -->
+
+<section class="ot-gallery py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5 ot-reveal">
+
+            <span class="ot-subtitle">
+                BEYOND THE WORKPLACE
+            </span>
+
+            <h2 class="ot-heading">
+                Life at Our Company
+            </h2>
+
+            <p class="ot-description mx-auto">
+
+                Celebrating teamwork, professional
+                development and shared achievements.
+
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            @foreach (var photo in gallery)
+            {
+                <div class="col-md-6 col-lg-4 ot-reveal">
+
+                    <button type="button"
+                            class="ot-gallery-card"
+                            data-image="@Url.Content("~/images/team/" + photo.Image)"
+                            data-title="@photo.Title"
+                            aria-label="View @photo.Title">
+
+                        <img src="@Url.Content("~/images/team/" + photo.Image)"
+                             alt="@photo.Title"
+                             loading="lazy" />
+
+                        <span class="ot-gallery-caption">
+
+                            <span>@photo.Title</span>
+
+                            <i class="bi bi-zoom-in"></i>
+
+                        </span>
+
+                    </button>
+
+                </div>
+            }
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     Member Profile Modal
+========================== -->
+
+<div class="modal fade"
+     id="otProfileModal"
+     tabindex="-1"
+     aria-labelledby="otModalName"
+     aria-hidden="true">
+
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+
+        <div class="modal-content ot-modal-content">
+
+            <div class="modal-header">
+
+                <h5 class="modal-title">
+                    Team Member Profile
+                </h5>
+
+                <button type="button"
+                        class="btn-close btn-close-white"
+                        data-bs-dismiss="modal"
+                        aria-label="Close">
+                </button>
+
+            </div>
+
+            <div class="modal-body p-4">
+
+                <div class="row align-items-center g-4">
+
+                    <div class="col-md-5">
+
+                        <img id="otModalImage"
+                             class="ot-modal-profile-image"
+                             alt="Team member photograph" />
+
+                    </div>
+
+                    <div class="col-md-7">
+
+                        <span class="ot-subtitle">
+                            MEET OUR PROFESSIONAL
+                        </span>
+
+                        <h2 id="otModalName"
+                            class="ot-heading">
+                        </h2>
+
+                        <h5 id="otModalDesignation"
+                            class="ot-designation">
+                        </h5>
+
+                        <p id="otModalDescription"
+                           class="ot-description mt-3">
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+     Gallery Image Modal
+========================== -->
+
+<div class="modal fade"
+     id="otGalleryModal"
+     tabindex="-1"
+     aria-labelledby="otGalleryTitle"
+     aria-hidden="true">
+
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+
+        <div class="modal-content ot-modal-content">
+
+            <div class="modal-header">
+
+                <h5 class="modal-title"
+                    id="otGalleryTitle">
+                </h5>
+
+                <button type="button"
+                        class="btn-close btn-close-white"
+                        data-bs-dismiss="modal"
+                        aria-label="Close">
+                </button>
+
+            </div>
+
+            <div class="modal-body text-center p-2">
+
+                <img id="otGalleryImage"
+                     class="img-fluid ot-modal-gallery-image"
+                     alt="Team gallery photograph" />
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+     Join Our Team
+========================== -->
+
+<section class="ot-cta py-5">
+
+    <div class="container">
+
+        <div class="row align-items-center g-4">
+
+            <div class="col-lg-8">
+
+                <h2>Grow With Our Team</h2>
+
+                <p>
+
+                    Join a working culture that values
+                    dedication, teamwork, professional
+                    development and service excellence.
+
+                </p>
+
+            </div>
+
+            <div class="col-lg-4 text-lg-end">
+
+                <a href="/contact"
+                   class="btn ot-contact-btn">
+
+                    Join Our Team
+
+                    <i class="bi bi-arrow-right ms-2"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<script src="~/js/about/our-team.js"
+        asp-append-version="true"
+        defer>
+</script>

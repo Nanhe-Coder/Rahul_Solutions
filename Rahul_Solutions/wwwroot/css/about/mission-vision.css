@@ -1,0 +1,363 @@
+﻿
+:root {
+    --mv-primary: #102a43;
+    --mv-secondary: #c62828;
+    --mv-text: #64748b;
+    --mv-light: #f5f7fa;
+    --mv-white: #ffffff;
+}
+
+
+/* =========================
+   Hero Section
+========================== */
+
+.mv-hero {
+    min-height: 340px;
+    display: flex;
+    align-items: center;
+    color: var(--mv-white);
+    background: linear-gradient( rgba(16, 42, 67, 0.85), rgba(16, 42, 67, 0.75) ), url('/images/about/mission-vision-banner.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+    .mv-hero h1 {
+        font-size: clamp(32px, 5vw, 52px);
+        font-weight: 700;
+        margin: 15px 0;
+    }
+
+    .mv-hero p {
+        font-size: 18px;
+        margin-bottom: 0;
+    }
+
+.mv-breadcrumb {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 14px;
+}
+
+    .mv-breadcrumb a {
+        color: var(--mv-white);
+        text-decoration: none;
+    }
+
+        .mv-breadcrumb a:hover {
+            text-decoration: underline;
+        }
+
+
+/* =========================
+   Common Section Styling
+========================== */
+
+.mv-subtitle {
+    display: inline-block;
+    color: var(--mv-secondary);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.mv-heading {
+    color: var(--mv-primary);
+    font-size: clamp(26px, 4vw, 38px);
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.mv-description {
+    max-width: 750px;
+    color: var(--mv-text);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* =========================
+   Mission & Vision Cards
+========================== */
+
+.mv-purpose {
+    background: var(--mv-white);
+}
+
+.mv-card {
+    height: 100%;
+    background: var(--mv-white);
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: box-shadow 0.3s ease;
+}
+
+    .mv-card:hover {
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+    }
+
+.mv-card-image {
+    height: 260px;
+    overflow: hidden;
+}
+
+    .mv-card-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+    }
+
+.mv-card:hover .mv-card-image img {
+    transform: scale(1.05);
+}
+
+.mv-card-content {
+    position: relative;
+    padding: 50px 30px 30px;
+}
+
+.mv-card-icon {
+    position: absolute;
+    top: -35px;
+    left: 30px;
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--mv-secondary);
+    color: var(--mv-white);
+    border: 4px solid var(--mv-white);
+    border-radius: 12px;
+    font-size: 30px;
+}
+
+.mv-card-label {
+    color: var(--mv-secondary);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.mv-card-content h2 {
+    color: var(--mv-primary);
+    font-size: 30px;
+    font-weight: 700;
+    margin: 10px 0 18px;
+}
+
+.mv-card-content p {
+    color: var(--mv-text);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.mv-feature-list {
+    list-style: none;
+    padding: 0;
+    margin: 25px 0 0;
+}
+
+    .mv-feature-list li {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        color: var(--mv-primary);
+        margin-bottom: 15px;
+        font-size: 15px;
+    }
+
+    .mv-feature-list i {
+        color: var(--mv-secondary);
+        flex-shrink: 0;
+    }
+
+
+/* =========================
+   Core Values Section
+========================== */
+
+.mv-values {
+    background: var(--mv-light);
+}
+
+.mv-value-card {
+    height: 100%;
+    padding: 35px 25px;
+    background: var(--mv-white);
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+    .mv-value-card:hover {
+        transform: translateY(-8px);
+        border-color: var(--mv-secondary);
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.07);
+    }
+
+.mv-value-icon {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff0f0;
+    color: var(--mv-secondary);
+    font-size: 32px;
+    border-radius: 50%;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.mv-value-card:hover .mv-value-icon {
+    background: var(--mv-secondary);
+    color: var(--mv-white);
+}
+
+.mv-value-card h4 {
+    color: var(--mv-primary);
+    font-size: 21px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.mv-value-card p {
+    color: var(--mv-text);
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+
+/* =========================
+   Commitment Section
+========================== */
+
+.mv-commitment {
+    background: var(--mv-primary);
+    color: var(--mv-white);
+}
+
+.mv-commitment-label {
+    display: inline-block;
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    color: #fca5a5;
+    margin-bottom: 12px;
+}
+
+.mv-commitment h2 {
+    font-size: clamp(26px, 4vw, 36px);
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.mv-commitment p {
+    color: #dbe4ee;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+.mv-contact-btn {
+    background: var(--mv-secondary);
+    color: var(--mv-white);
+    padding: 15px 25px;
+    border-radius: 5px;
+    font-weight: 500;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+    .mv-contact-btn:hover {
+        background: var(--mv-white);
+        color: var(--mv-primary);
+    }
+
+
+/* =========================
+   Scroll Animation
+========================== */
+
+.mv-reveal.mv-animate {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+    .mv-reveal.mv-animate.mv-visible {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+
+/* =========================
+   Responsive Design
+========================== */
+
+@media (max-width: 767px) {
+
+    .mv-hero {
+        min-height: 260px;
+    }
+
+        .mv-hero p {
+            font-size: 15px;
+        }
+
+    .mv-card-image {
+        height: 210px;
+    }
+
+    .mv-card-content {
+        padding: 45px 20px 25px;
+    }
+
+    .mv-card-icon {
+        left: 20px;
+    }
+
+    .mv-card-content h2 {
+        font-size: 26px;
+    }
+
+    .mv-value-card {
+        padding: 25px 20px;
+    }
+
+    .mv-commitment {
+        text-align: center;
+    }
+}
+
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .mv-reveal.mv-animate {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    .mv-card,
+    .mv-card-image img,
+    .mv-value-card,
+    .mv-value-icon,
+    .mv-contact-btn {
+        transition: none;
+    }
+
+        .mv-value-card:hover,
+        .mv-card:hover .mv-card-image img {
+            transform: none;
+        }
+}

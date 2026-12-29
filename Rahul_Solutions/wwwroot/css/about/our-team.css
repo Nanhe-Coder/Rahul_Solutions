@@ -1,0 +1,645 @@
+﻿
+:root {
+    --ot-primary: #102a43;
+    --ot-secondary: #c62828;
+    --ot-text: #64748b;
+    --ot-white: #ffffff;
+    --ot-light: #f5f7fa;
+    --ot-border: #e2e8f0;
+}
+
+
+/* =========================
+   Hero Section
+========================== */
+
+.ot-hero {
+    min-height: 340px;
+    display: flex;
+    align-items: center;
+    color: var(--ot-white);
+    background: linear-gradient( rgba(16, 42, 67, 0.85), rgba(16, 42, 67, 0.75) ), url('/images/team/team-banner.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+    .ot-hero h1 {
+        font-size: clamp(32px, 5vw, 52px);
+        font-weight: 700;
+        margin: 15px 0;
+    }
+
+    .ot-hero p {
+        font-size: 18px;
+        margin-bottom: 0;
+    }
+
+.ot-breadcrumb {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 14px;
+}
+
+    .ot-breadcrumb a {
+        color: var(--ot-white);
+        text-decoration: none;
+    }
+
+        .ot-breadcrumb a:hover {
+            text-decoration: underline;
+        }
+
+
+/* =========================
+   Common Section Styling
+========================== */
+
+.ot-subtitle {
+    display: inline-block;
+    color: var(--ot-secondary);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.ot-heading {
+    color: var(--ot-primary);
+    font-size: clamp(26px, 4vw, 38px);
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.ot-description {
+    max-width: 750px;
+    color: var(--ot-text);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.ot-primary-btn {
+    background: var(--ot-secondary);
+    color: var(--ot-white);
+    padding: 13px 25px;
+    font-weight: 500;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+
+    .ot-primary-btn:hover {
+        background: var(--ot-primary);
+        color: var(--ot-white);
+    }
+
+
+/* =========================
+   Team Overview
+========================== */
+
+.ot-overview {
+    background: var(--ot-white);
+}
+
+.ot-overview-wrapper {
+    position: relative;
+    padding-bottom: 30px;
+}
+
+.ot-overview-image {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.ot-image-label {
+    position: absolute;
+    right: 20px;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: var(--ot-primary);
+    color: var(--ot-white);
+    padding: 20px 25px;
+    border-left: 5px solid var(--ot-secondary);
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+    .ot-image-label i {
+        font-size: 36px;
+    }
+
+    .ot-image-label h5 {
+        font-size: 18px;
+        font-weight: 600;
+        margin-bottom: 5px;
+    }
+
+    .ot-image-label span {
+        color: #dbe4ee;
+        font-size: 13px;
+    }
+
+.ot-check-list {
+    list-style: none;
+    padding: 0;
+    margin: 25px 0;
+}
+
+    .ot-check-list li {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        color: var(--ot-primary);
+        font-weight: 500;
+        margin-bottom: 14px;
+    }
+
+    .ot-check-list i {
+        color: var(--ot-secondary);
+        flex-shrink: 0;
+    }
+
+
+/* =========================
+   Leadership & Management
+========================== */
+
+.ot-leadership {
+    background: var(--ot-light);
+    scroll-margin-top: 100px;
+}
+
+.ot-management {
+    background: var(--ot-white);
+}
+
+.ot-member-card {
+    height: 100%;
+    background: var(--ot-white);
+    border: 1px solid var(--ot-border);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+    .ot-member-card:hover {
+        transform: translateY(-7px);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+    }
+
+.ot-member-image {
+    position: relative;
+    height: 330px;
+    overflow: hidden;
+    background: var(--ot-light);
+}
+
+    .ot-member-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center top;
+        transition: transform 0.5s ease;
+    }
+
+.ot-member-card:hover .ot-member-image img {
+    transform: scale(1.05);
+}
+
+.ot-member-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 25px;
+    background: linear-gradient( transparent 30%, rgba(16, 42, 67, 0.9) );
+    opacity: 0;
+    transform: translateY(15px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.ot-member-card:hover .ot-member-overlay,
+.ot-member-card:focus-within .ot-member-overlay {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.ot-profile-btn {
+    background: var(--ot-secondary);
+    color: var(--ot-white);
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: 500;
+}
+
+    .ot-profile-btn:hover {
+        background: var(--ot-white);
+        color: var(--ot-primary);
+    }
+
+.ot-member-content {
+    padding: 25px;
+    text-align: center;
+    border-top: 3px solid var(--ot-secondary);
+}
+
+    .ot-member-content h3 {
+        color: var(--ot-primary);
+        font-size: 23px;
+        font-weight: 700;
+        margin-bottom: 8px;
+    }
+
+.ot-designation {
+    display: inline-block;
+    color: var(--ot-secondary);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.ot-member-content p {
+    color: var(--ot-text);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 15px 0 0;
+}
+
+
+/* =========================
+   Operational Departments
+========================== */
+
+.ot-departments {
+    background: var(--ot-light);
+}
+
+.ot-department-card {
+    position: relative;
+    height: 100%;
+    padding: 35px 22px;
+    background: var(--ot-white);
+    border: 1px solid var(--ot-border);
+    border-radius: 10px;
+    text-align: center;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+    .ot-department-card::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 0;
+        height: 4px;
+        background: var(--ot-secondary);
+        transition: width 0.3s ease;
+    }
+
+    .ot-department-card:hover {
+        transform: translateY(-7px);
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+    }
+
+        .ot-department-card:hover::after {
+            width: 100%;
+        }
+
+.ot-department-icon {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff0f0;
+    color: var(--ot-secondary);
+    font-size: 32px;
+    border-radius: 50%;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.ot-department-card:hover .ot-department-icon {
+    background: var(--ot-secondary);
+    color: var(--ot-white);
+}
+
+.ot-department-card h3 {
+    color: var(--ot-primary);
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.ot-department-card p {
+    color: var(--ot-text);
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+
+/* =========================
+   Employee Development
+========================== */
+
+.ot-values {
+    background: var(--ot-primary);
+    color: var(--ot-white);
+}
+
+.ot-light-subtitle {
+    display: inline-block;
+    color: #fca5a5;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.ot-values h2 {
+    font-size: clamp(26px, 4vw, 38px);
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.ot-light-description {
+    color: #dbe4ee;
+    line-height: 1.8;
+}
+
+.ot-value-card {
+    height: 100%;
+    padding: 25px 15px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+    transition: background 0.3s ease;
+}
+
+    .ot-value-card:hover {
+        background: rgba(255, 255, 255, 0.07);
+    }
+
+.ot-value-icon {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    font-size: 34px;
+}
+
+.ot-value-card h3 {
+    font-size: 19px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.ot-value-card p {
+    color: #dbe4ee;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+
+/* =========================
+   Team Gallery
+========================== */
+
+.ot-gallery {
+    background: var(--ot-white);
+}
+
+.ot-gallery-card {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 280px;
+    padding: 0;
+    border: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: zoom-in;
+}
+
+    .ot-gallery-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+    }
+
+    .ot-gallery-card:hover img {
+        transform: scale(1.08);
+    }
+
+.ot-gallery-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 35px 20px 20px;
+    background: linear-gradient( transparent, rgba(16, 42, 67, 0.95) );
+    color: var(--ot-white);
+    font-size: 16px;
+    font-weight: 600;
+}
+
+    .ot-gallery-caption i {
+        font-size: 22px;
+    }
+
+
+/* =========================
+   Bootstrap Modals
+========================== */
+
+.ot-modal-content {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+    .ot-modal-content .modal-header {
+        background: var(--ot-primary);
+        color: var(--ot-white);
+    }
+
+.ot-modal-profile-image {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 8px;
+}
+
+.ot-modal-gallery-image {
+    max-height: 75vh;
+    width: auto;
+    object-fit: contain;
+}
+
+
+/* =========================
+   Join Our Team CTA
+========================== */
+
+.ot-cta {
+    background: var(--ot-secondary);
+    color: var(--ot-white);
+}
+
+    .ot-cta h2 {
+        font-size: clamp(26px, 4vw, 36px);
+        font-weight: 700;
+        margin-bottom: 15px;
+    }
+
+    .ot-cta p {
+        font-size: 16px;
+        line-height: 1.8;
+        margin-bottom: 0;
+    }
+
+.ot-contact-btn {
+    background: var(--ot-white);
+    color: var(--ot-secondary);
+    padding: 15px 28px;
+    font-weight: 600;
+    border-radius: 5px;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+    .ot-contact-btn:hover {
+        background: var(--ot-primary);
+        color: var(--ot-white);
+    }
+
+
+/* =========================
+   Scroll Animation
+========================== */
+
+.ot-reveal.ot-animate {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+    .ot-reveal.ot-animate.ot-visible {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+
+/* =========================
+   Responsive Design
+========================== */
+
+@media (max-width: 767px) {
+
+    .ot-hero {
+        min-height: 260px;
+    }
+
+        .ot-hero p {
+            font-size: 15px;
+        }
+
+    .ot-overview-image {
+        height: 280px;
+    }
+
+    .ot-image-label {
+        right: 10px;
+        left: 10px;
+        padding: 15px;
+    }
+
+        .ot-image-label i {
+            font-size: 28px;
+        }
+
+        .ot-image-label h5 {
+            font-size: 15px;
+        }
+
+    .ot-member-image {
+        height: 300px;
+    }
+
+    .ot-member-content {
+        padding: 20px;
+    }
+
+    .ot-gallery-card {
+        height: 230px;
+    }
+
+    .ot-modal-profile-image {
+        height: 280px;
+    }
+
+    .ot-cta {
+        text-align: center;
+    }
+}
+
+
+/* Touch Screen Support */
+
+@media (hover: none) {
+
+    .ot-member-overlay {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ot-reveal.ot-animate {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    .ot-member-card,
+    .ot-member-image img,
+    .ot-member-overlay,
+    .ot-department-card,
+    .ot-department-card::after,
+    .ot-department-icon,
+    .ot-gallery-card img,
+    .ot-value-card,
+    .ot-primary-btn,
+    .ot-contact-btn {
+        transition: none;
+    }
+
+        .ot-member-card:hover,
+        .ot-member-card:hover img,
+        .ot-department-card:hover,
+        .ot-gallery-card:hover img {
+            transform: none;
+        }
+}

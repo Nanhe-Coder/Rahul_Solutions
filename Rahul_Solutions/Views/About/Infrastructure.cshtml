@@ -1,0 +1,576 @@
+﻿
+@{
+    ViewData["Title"] = "Our Infrastructure";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+
+    var facilities = new[]
+    {
+        new
+        {
+            Title = "Cleaning Equipment",
+            Image = "cleaning-equipment.jpg",
+            Icon = "bi-stars",
+            Category = "cleaning",
+            Description = "Professional cleaning equipment designed to support efficient and hygienic commercial and industrial environments."
+        },
+        new
+        {
+            Title = "Packaging Machinery",
+            Image = "packaging-machinery.jpg",
+            Icon = "bi-box-seam",
+            Category = "packaging",
+            Description = "Packaging equipment and organized workstations focused on product protection, accuracy and operational efficiency."
+        },
+        new
+        {
+            Title = "Storage Facilities",
+            Image = "storage-facility.jpg",
+            Icon = "bi-building",
+            Category = "facilities",
+            Description = "Organized storage areas designed to support systematic material management and safe product handling."
+        },
+        new
+        {
+            Title = "Material Handling",
+            Image = "material-handling.jpg",
+            Icon = "bi-truck",
+            Category = "facilities",
+            Description = "Material handling equipment supporting efficient movement, loading, unloading and operational activities."
+        },
+        new
+        {
+            Title = "Quality Control",
+            Image = "quality-control.jpg",
+            Icon = "bi-shield-check",
+            Category = "facilities",
+            Description = "Structured inspection processes focused on maintaining consistent quality and service standards."
+        },
+        new
+        {
+            Title = "Technology & Systems",
+            Image = "technology-systems.jpg",
+            Icon = "bi-pc-display",
+            Category = "technology",
+            Description = "Technology-enabled processes supporting operational visibility, documentation and efficient service management."
+        }
+    };
+
+    var strengths = new[]
+    {
+        new
+        {
+            Icon = "bi-gear-wide-connected",
+            Title = "Operational Efficiency",
+            Description = "Optimized processes and resources."
+        },
+        new
+        {
+            Icon = "bi-shield-check",
+            Title = "Workplace Safety",
+            Description = "Responsible operational practices."
+        },
+        new
+        {
+            Icon = "bi-patch-check",
+            Title = "Quality Standards",
+            Description = "Consistent service performance."
+        },
+        new
+        {
+            Icon = "bi-graph-up-arrow",
+            Title = "Scalable Solutions",
+            Description = "Supporting evolving business needs."
+        }
+    };
+}
+
+<link rel="stylesheet"
+      href="~/css/about/infrastructure.css"
+      asp-append-version="true" />
+
+
+<!-- =========================
+     Hero Section
+========================== -->
+
+<section class="infra-hero">
+
+    <div class="container text-center">
+
+        <nav class="infra-breadcrumb"
+             aria-label="Breadcrumb">
+
+            <a href="/">Home</a>
+
+            <span>/</span>
+
+            <a href="/about/company-overview">
+                About Us
+            </a>
+
+            <span>/</span>
+
+            <span aria-current="page">
+                Infrastructure
+            </span>
+
+        </nav>
+
+        <h1>Our Infrastructure</h1>
+
+        <p>
+            Built for Efficiency. Designed for Excellence.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     Infrastructure Overview
+========================== -->
+
+<section class="infra-overview py-5">
+
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-6 infra-reveal">
+
+                <div class="infra-overview-wrapper">
+
+                    <img src="~/images/infrastructure/infrastructure-overview.jpg"
+                         class="infra-overview-image"
+                         alt="Company infrastructure and operational facilities"
+                         loading="lazy" />
+
+                    <div class="infra-image-label">
+
+                        <i class="bi bi-buildings"></i>
+
+                        <div>
+
+                            <h5>Operational Excellence</h5>
+
+                            <span>Infrastructure for Better Performance</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-6 infra-reveal">
+
+                <span class="infra-subtitle">
+                    OUR OPERATIONAL STRENGTH
+                </span>
+
+                <h2 class="infra-heading">
+                    Infrastructure That Powers Performance
+                </h2>
+
+                <p class="infra-description">
+
+                    Our infrastructure is designed to support
+                    professional cleaning, packaging and
+                    operational services through appropriate
+                    equipment, organized facilities and
+                    efficient working processes.
+
+                </p>
+
+                <p class="infra-description">
+
+                    We focus on developing operational
+                    capabilities that support quality,
+                    workplace safety, productivity and
+                    the evolving requirements of our customers.
+
+                </p>
+
+                <ul class="infra-check-list">
+
+                    <li>
+                        <i class="bi bi-check-circle-fill"></i>
+                        Professional cleaning equipment
+                    </li>
+
+                    <li>
+                        <i class="bi bi-check-circle-fill"></i>
+                        Efficient packaging workstations
+                    </li>
+
+                    <li>
+                        <i class="bi bi-check-circle-fill"></i>
+                        Organized storage and handling facilities
+                    </li>
+
+                    <li>
+                        <i class="bi bi-check-circle-fill"></i>
+                        Quality and safety-focused processes
+                    </li>
+
+                    <li>
+                        <i class="bi bi-check-circle-fill"></i>
+                        Technology-enabled operations
+                    </li>
+
+                </ul>
+
+                <a href="#infrastructure-facilities"
+                   class="btn infra-primary-btn">
+
+                    Explore Our Facilities
+
+                    <i class="bi bi-arrow-down ms-2"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     Infrastructure Facilities
+========================== -->
+
+<section class="infra-facilities py-5"
+         id="infrastructure-facilities">
+
+    <div class="container">
+
+        <div class="text-center mb-5 infra-reveal">
+
+            <span class="infra-subtitle">
+                OUR CAPABILITIES
+            </span>
+
+            <h2 class="infra-heading">
+                Infrastructure & Facilities
+            </h2>
+
+            <p class="infra-description mx-auto">
+
+                Equipment, facilities and operational
+                systems designed to support dependable
+                and efficient service delivery.
+
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            @foreach (var facility in facilities)
+            {
+                <div class="col-md-6 col-lg-4 infra-reveal">
+
+                    <article class="infra-facility-card">
+
+                        <div class="infra-card-image">
+
+                            <img src="@Url.Content("~/images/infrastructure/" + facility.Image)"
+                                 alt="@facility.Title"
+                                 loading="lazy" />
+
+                        </div>
+
+                        <div class="infra-card-content">
+
+                            <div class="infra-card-icon">
+
+                                <i class="bi @facility.Icon"></i>
+
+                            </div>
+
+                            <h3>@facility.Title</h3>
+
+                            <p>@facility.Description</p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+            }
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     Operational Strengths
+========================== -->
+
+<section class="infra-strengths py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5 infra-reveal">
+
+            <span class="infra-light-subtitle">
+                BUILT FOR BETTER RESULTS
+            </span>
+
+            <h2>
+                Designed for Operational Excellence
+            </h2>
+
+            <p class="infra-light-description">
+
+                Infrastructure that supports quality,
+                efficiency and sustainable business growth.
+
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            @foreach (var strength in strengths)
+            {
+                <div class="col-sm-6 col-lg-3 infra-reveal">
+
+                    <div class="infra-strength-card">
+
+                        <div class="infra-strength-icon">
+
+                            <i class="bi @strength.Icon"></i>
+
+                        </div>
+
+                        <h3>@strength.Title</h3>
+
+                        <p>@strength.Description</p>
+
+                    </div>
+
+                </div>
+            }
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     Infrastructure Gallery
+========================== -->
+
+<section class="infra-gallery py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-4 infra-reveal">
+
+            <span class="infra-subtitle">
+                EXPLORE OUR FACILITIES
+            </span>
+
+            <h2 class="infra-heading">
+                Infrastructure Gallery
+            </h2>
+
+            <p class="infra-description mx-auto">
+
+                Explore our equipment, facilities
+                and operational capabilities.
+
+            </p>
+
+        </div>
+
+
+        <!-- Gallery Filter Buttons -->
+
+        <div class="infra-filter-buttons"
+             role="group"
+             aria-label="Filter infrastructure gallery">
+
+            <button type="button"
+                    class="infra-filter-btn active"
+                    data-filter="all"
+                    aria-pressed="true">
+                All
+            </button>
+
+            <button type="button"
+                    class="infra-filter-btn"
+                    data-filter="cleaning"
+                    aria-pressed="false">
+                Cleaning
+            </button>
+
+            <button type="button"
+                    class="infra-filter-btn"
+                    data-filter="packaging"
+                    aria-pressed="false">
+                Packaging
+            </button>
+
+            <button type="button"
+                    class="infra-filter-btn"
+                    data-filter="facilities"
+                    aria-pressed="false">
+                Facilities
+            </button>
+
+            <button type="button"
+                    class="infra-filter-btn"
+                    data-filter="technology"
+                    aria-pressed="false">
+                Technology
+            </button>
+
+        </div>
+
+
+        <!-- Gallery Images -->
+
+        <div class="row g-4" id="infraGallery">
+
+            @foreach (var facility in facilities)
+            {
+                <div class="col-sm-6 col-lg-4 infra-gallery-item"
+                     data-category="@facility.Category">
+
+                    <button type="button"
+                            class="infra-gallery-card"
+                            data-image="@Url.Content("~/images/infrastructure/" + facility.Image)"
+                            data-title="@facility.Title"
+                            aria-label="View @facility.Title image">
+
+                        <img src="@Url.Content("~/images/infrastructure/" + facility.Image)"
+                             alt="@facility.Title"
+                             loading="lazy" />
+
+                        <span class="infra-gallery-overlay">
+
+                            <i class="bi bi-zoom-in"></i>
+
+                            <span>@facility.Title</span>
+
+                        </span>
+
+                    </button>
+
+                </div>
+            }
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     Bootstrap Image Modal
+========================== -->
+
+<div class="modal fade"
+     id="infraImageModal"
+     tabindex="-1"
+     aria-labelledby="infraModalTitle"
+     aria-hidden="true">
+
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+
+        <div class="modal-content infra-modal-content">
+
+            <div class="modal-header">
+
+                <h5 class="modal-title"
+                    id="infraModalTitle">
+
+                    Infrastructure Image
+
+                </h5>
+
+                <button type="button"
+                        class="btn-close btn-close-white"
+                        data-bs-dismiss="modal"
+                        aria-label="Close">
+                </button>
+
+            </div>
+
+            <div class="modal-body text-center p-2">
+
+                <img id="infraModalImage"
+                     class="img-fluid infra-modal-image"
+                     alt="Selected infrastructure photograph" />
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+     Call To Action
+========================== -->
+
+<section class="infra-cta py-5">
+
+    <div class="container">
+
+        <div class="row align-items-center g-4">
+
+            <div class="col-lg-8">
+
+                <h2>
+                    Infrastructure You Can Rely On
+                </h2>
+
+                <p>
+
+                    Connect with us to discuss your cleaning,
+                    packaging and operational requirements.
+
+                </p>
+
+            </div>
+
+            <div class="col-lg-4 text-lg-end">
+
+                <a href="/contact"
+                   class="btn infra-contact-btn">
+
+                    Contact Us
+
+                    <i class="bi bi-arrow-right ms-2"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<script src="~/js/about/infrastructure.js"
+        asp-append-version="true"
+        defer>
+</script>

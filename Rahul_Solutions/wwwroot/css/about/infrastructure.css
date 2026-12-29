@@ -1,0 +1,578 @@
+﻿
+:root {
+    --infra-primary: #102a43;
+    --infra-secondary: #c62828;
+    --infra-text: #64748b;
+    --infra-white: #ffffff;
+    --infra-light: #f5f7fa;
+    --infra-border: #e2e8f0;
+}
+
+
+/* =========================
+   Hero Section
+========================== */
+
+.infra-hero {
+    min-height: 340px;
+    display: flex;
+    align-items: center;
+    color: var(--infra-white);
+    background: linear-gradient( rgba(16, 42, 67, 0.85), rgba(16, 42, 67, 0.75) ), url('/images/infrastructure/infrastructure-banner.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+    .infra-hero h1 {
+        font-size: clamp(32px, 5vw, 52px);
+        font-weight: 700;
+        margin: 15px 0;
+    }
+
+    .infra-hero p {
+        font-size: 18px;
+        margin-bottom: 0;
+    }
+
+.infra-breadcrumb {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 14px;
+}
+
+    .infra-breadcrumb a {
+        color: var(--infra-white);
+        text-decoration: none;
+    }
+
+        .infra-breadcrumb a:hover {
+            text-decoration: underline;
+        }
+
+
+/* =========================
+   Common Styling
+========================== */
+
+.infra-subtitle {
+    display: inline-block;
+    color: var(--infra-secondary);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.infra-heading {
+    color: var(--infra-primary);
+    font-size: clamp(26px, 4vw, 38px);
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.infra-description {
+    max-width: 750px;
+    color: var(--infra-text);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.infra-primary-btn {
+    background: var(--infra-secondary);
+    color: var(--infra-white);
+    padding: 13px 25px;
+    font-weight: 500;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+
+    .infra-primary-btn:hover {
+        background: var(--infra-primary);
+        color: var(--infra-white);
+    }
+
+
+/* =========================
+   Infrastructure Overview
+========================== */
+
+.infra-overview {
+    background: var(--infra-white);
+}
+
+.infra-overview-wrapper {
+    position: relative;
+    padding-bottom: 30px;
+}
+
+.infra-overview-image {
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.infra-image-label {
+    position: absolute;
+    right: 20px;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: var(--infra-primary);
+    color: var(--infra-white);
+    padding: 20px 25px;
+    border-left: 5px solid var(--infra-secondary);
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+    .infra-image-label i {
+        font-size: 36px;
+    }
+
+    .infra-image-label h5 {
+        font-size: 18px;
+        font-weight: 600;
+        margin-bottom: 5px;
+    }
+
+    .infra-image-label span {
+        color: #dbe4ee;
+        font-size: 13px;
+    }
+
+.infra-check-list {
+    list-style: none;
+    padding: 0;
+    margin: 25px 0;
+}
+
+    .infra-check-list li {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        margin-bottom: 14px;
+        color: var(--infra-primary);
+        font-weight: 500;
+    }
+
+    .infra-check-list i {
+        color: var(--infra-secondary);
+        flex-shrink: 0;
+    }
+
+
+/* =========================
+   Infrastructure Facilities
+========================== */
+
+.infra-facilities {
+    background: var(--infra-light);
+    scroll-margin-top: 100px;
+}
+
+.infra-facility-card {
+    height: 100%;
+    background: var(--infra-white);
+    border: 1px solid var(--infra-border);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+    .infra-facility-card:hover {
+        transform: translateY(-7px);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+    }
+
+.infra-card-image {
+    height: 240px;
+    overflow: hidden;
+}
+
+    .infra-card-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+    }
+
+.infra-facility-card:hover .infra-card-image img {
+    transform: scale(1.06);
+}
+
+.infra-card-content {
+    position: relative;
+    padding: 45px 25px 30px;
+}
+
+.infra-card-icon {
+    position: absolute;
+    top: -32px;
+    left: 25px;
+    width: 64px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--infra-secondary);
+    color: var(--infra-white);
+    border: 4px solid var(--infra-white);
+    border-radius: 10px;
+    font-size: 28px;
+}
+
+.infra-card-content h3 {
+    color: var(--infra-primary);
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.infra-card-content p {
+    color: var(--infra-text);
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+
+/* =========================
+   Operational Strengths
+========================== */
+
+.infra-strengths {
+    background: var(--infra-primary);
+    color: var(--infra-white);
+}
+
+.infra-light-subtitle {
+    display: inline-block;
+    color: #fca5a5;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.infra-strengths h2 {
+    font-size: clamp(26px, 4vw, 38px);
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.infra-light-description {
+    color: #dbe4ee;
+    line-height: 1.8;
+}
+
+.infra-strength-card {
+    height: 100%;
+    padding: 25px 15px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+    transition: background 0.3s ease;
+}
+
+    .infra-strength-card:hover {
+        background: rgba(255, 255, 255, 0.07);
+    }
+
+.infra-strength-icon {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    font-size: 34px;
+}
+
+.infra-strength-card h3 {
+    font-size: 19px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.infra-strength-card p {
+    color: #dbe4ee;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+
+/* =========================
+   Gallery Filter Buttons
+========================== */
+
+.infra-filter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 35px;
+}
+
+.infra-filter-btn {
+    border: 1px solid var(--infra-border);
+    background: var(--infra-white);
+    color: var(--infra-primary);
+    padding: 10px 22px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+    .infra-filter-btn:hover,
+    .infra-filter-btn.active {
+        background: var(--infra-secondary);
+        color: var(--infra-white);
+        border-color: var(--infra-secondary);
+    }
+
+
+/* =========================
+   Infrastructure Gallery
+========================== */
+
+.infra-gallery {
+    background: var(--infra-white);
+}
+
+.infra-gallery-item[hidden] {
+    display: none !important;
+}
+
+.infra-gallery-card {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 260px;
+    padding: 0;
+    border: 0;
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: zoom-in;
+}
+
+    .infra-gallery-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+    }
+
+.infra-gallery-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: rgba(16, 42, 67, 0.8);
+    color: var(--infra-white);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+    .infra-gallery-overlay i {
+        font-size: 34px;
+    }
+
+    .infra-gallery-overlay span {
+        font-size: 18px;
+        font-weight: 600;
+    }
+
+.infra-gallery-card:hover img,
+.infra-gallery-card:focus-visible img {
+    transform: scale(1.08);
+}
+
+.infra-gallery-card:hover .infra-gallery-overlay,
+.infra-gallery-card:focus-visible .infra-gallery-overlay {
+    opacity: 1;
+}
+
+
+/* =========================
+   Image Modal
+========================== */
+
+.infra-modal-content {
+    background: var(--infra-primary);
+    color: var(--infra-white);
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+    .infra-modal-content .modal-header {
+        border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+.infra-modal-image {
+    max-height: 75vh;
+    width: auto;
+    object-fit: contain;
+}
+
+
+/* =========================
+   Call To Action
+========================== */
+
+.infra-cta {
+    background: var(--infra-secondary);
+    color: var(--infra-white);
+}
+
+    .infra-cta h2 {
+        font-size: clamp(26px, 4vw, 36px);
+        font-weight: 700;
+        margin-bottom: 15px;
+    }
+
+    .infra-cta p {
+        font-size: 16px;
+        line-height: 1.8;
+        margin-bottom: 0;
+    }
+
+.infra-contact-btn {
+    background: var(--infra-white);
+    color: var(--infra-secondary);
+    padding: 15px 28px;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+    .infra-contact-btn:hover {
+        background: var(--infra-primary);
+        color: var(--infra-white);
+    }
+
+
+/* =========================
+   Scroll Animation
+========================== */
+
+.infra-reveal.infra-animate {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+    .infra-reveal.infra-animate.infra-visible {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+
+/* =========================
+   Mobile Responsive
+========================== */
+
+@media (max-width: 767px) {
+
+    .infra-hero {
+        min-height: 260px;
+    }
+
+        .infra-hero p {
+            font-size: 15px;
+        }
+
+    .infra-overview-image {
+        height: 280px;
+    }
+
+    .infra-image-label {
+        right: 10px;
+        left: 10px;
+        padding: 15px;
+    }
+
+        .infra-image-label h5 {
+            font-size: 15px;
+        }
+
+        .infra-image-label i {
+            font-size: 28px;
+        }
+
+    .infra-card-image {
+        height: 210px;
+    }
+
+    .infra-gallery-card {
+        height: 220px;
+    }
+
+    .infra-filter-btn {
+        padding: 8px 15px;
+        font-size: 13px;
+    }
+
+    .infra-cta {
+        text-align: center;
+    }
+}
+
+
+/* Touch Screen Support */
+
+@media (hover: none) {
+
+    .infra-gallery-overlay {
+        opacity: 1;
+        justify-content: flex-end;
+        padding: 15px;
+        background: linear-gradient( transparent, rgba(16, 42, 67, 0.85) );
+    }
+
+        .infra-gallery-overlay i {
+            font-size: 22px;
+        }
+}
+
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .infra-reveal.infra-animate {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    .infra-facility-card,
+    .infra-card-image img,
+    .infra-gallery-card img,
+    .infra-gallery-overlay,
+    .infra-filter-btn,
+    .infra-strength-card,
+    .infra-primary-btn,
+    .infra-contact-btn {
+        transition: none;
+    }
+
+        .infra-facility-card:hover,
+        .infra-facility-card:hover img,
+        .infra-gallery-card:hover img,
+        .infra-gallery-card:focus-visible img {
+            transform: none;
+        }
+}

@@ -1,0 +1,253 @@
+﻿@{
+    ViewData["Title"] = "Company Overview";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<link rel="stylesheet"
+      href="~/css/about/company-overview.css"
+      asp-append-version="true" />
+
+<!-- Hero Section -->
+<section class="overview-hero">
+    <div class="container text-center">
+
+        <div class="overview-breadcrumb">
+            <a href="/">Home</a>
+            <span> / About Us / Company Overview</span>
+        </div>
+
+        <h1>Company Overview</h1>
+
+        <p>Delivering Quality. Building Trust.</p>
+
+    </div>
+</section>
+
+
+<!-- Company Introduction -->
+<section class="company-introduction py-5">
+
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-6 reveal-section">
+
+                <img src="/images/about/company-overview.jpg"
+                     class="img-fluid overview-image"
+                     alt="Our company operations"
+                     loading="lazy" />
+
+            </div>
+
+            <div class="col-lg-6 reveal-section">
+
+                <span class="section-subtitle">
+                    WHO WE ARE
+                </span>
+
+                <h2 class="section-heading">
+                    Your Trusted Partner for Professional
+                    Service Solutions
+                </h2>
+
+                <p class="section-description">
+                    We are a service-oriented company
+                    providing professional cleaning,
+                    packaging and operational support
+                    solutions to businesses across
+                    different industries.
+                </p>
+
+                <p class="section-description">
+                    Our approach focuses on quality,
+                    operational efficiency, workplace
+                    safety and customer satisfaction.
+                    We aim to deliver reliable solutions
+                    tailored to our clients' requirements.
+                </p>
+
+                <div class="overview-feature">
+                    <i class="bi bi-check-circle-fill"></i>
+                    Quality-driven services
+                </div>
+
+                <div class="overview-feature">
+                    <i class="bi bi-check-circle-fill"></i>
+                    Skilled and dedicated professionals
+                </div>
+
+                <div class="overview-feature">
+                    <i class="bi bi-check-circle-fill"></i>
+                    Customer-focused approach
+                </div>
+
+                <a href="/about/mission-vision"
+                   class="btn overview-btn mt-4">
+                    Explore Our Mission
+                    <i class="bi bi-arrow-right ms-2"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Company Strengths -->
+<section class="company-strengths py-5">
+
+    <div class="container">
+
+        <div class="row g-4 text-center">
+
+            <div class="col-6 col-lg-3">
+                <i class="bi bi-shield-check"></i>
+                <h5>Quality Assurance</h5>
+                <p>Commitment to service quality</p>
+            </div>
+
+            <div class="col-6 col-lg-3">
+                <i class="bi bi-people"></i>
+                <h5>Professional Team</h5>
+                <p>Dedicated workforce</p>
+            </div>
+
+            <div class="col-6 col-lg-3">
+                <i class="bi bi-box-seam"></i>
+                <h5>Reliable Solutions</h5>
+                <p>Efficient service delivery</p>
+            </div>
+
+            <div class="col-6 col-lg-3">
+                <i class="bi bi-person-check"></i>
+                <h5>Customer Focus</h5>
+                <p>Building lasting relationships</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Core Services -->
+<section class="core-services py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <span class="section-subtitle">
+                WHAT WE DO
+            </span>
+
+            <h2 class="section-heading">
+                Our Core Services
+            </h2>
+
+            <p class="section-description">
+                Professional solutions for your
+                business requirements.
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-4 reveal-section">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="bi bi-stars"></i>
+                    </div>
+
+                    <h4>Cleaning Services</h4>
+
+                    <p>
+                        Commercial and industrial cleaning
+                        solutions focused on maintaining
+                        clean and hygienic workplaces.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6 col-lg-4 reveal-section">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="bi bi-box-seam"></i>
+                    </div>
+
+                    <h4>Packaging Services</h4>
+
+                    <p>
+                        Professional packaging solutions
+                        designed to support product
+                        protection and efficient handling.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6 col-lg-4 reveal-section">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="bi bi-building-gear"></i>
+                    </div>
+
+                    <h4>Facility Support</h4>
+
+                    <p>
+                        Operational support services
+                        designed around the day-to-day
+                        requirements of your business.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Call To Action -->
+<section class="overview-cta py-5">
+
+    <div class="container text-center">
+
+        <h2>Looking for a Reliable Service Partner?</h2>
+
+        <p>
+            Connect with us to discuss your business
+            and service requirements.
+        </p>
+
+        <a href="/contact" class="btn btn-light px-4 py-3">
+            Contact Us
+            <i class="bi bi-arrow-right ms-2"></i>
+        </a>
+
+    </div>
+
+</section>
+
+<script src="~/js/about/company-overview.js"
+        asp-append-version="true"
+        defer>
+</script>
